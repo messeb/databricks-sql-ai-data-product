@@ -1,0 +1,37 @@
+# Databricks Asset Bundle: SQL AI, LLM and ML examples.
+# Designed for the Databricks Free Edition (serverless compute, Unity Catalog `workspace` catalog).
+#
+# Deploy + run:
+#   databricks bundle validate
+#   databricks bundle deploy -t dev
+#   databricks bundle run -t dev sql_llm_ml_examples
+
+bundle:
+  name: sql_llm_ml_examples
+
+include:
+  - resources/*.yml
+
+sync:
+  # __pycache__/ and .venv/ are already ignored through .gitignore, which bundle sync respects.
+  exclude:
+    - local/**        # the DuckDB variant is not deployed to the workspace
+
+variables:
+  catalog:
+    description: Unity Catalog catalog. Free Edition provides `workspace`.
+    default: workspace
+  schema:
+    description: Schema created for the example tables and the registered model.
+    default: ai_examples
+  llm_endpoint:
+    description: >
+      Foundation Model endpoint used by ai_query(). Free Edition only exposes some models;
+      check Serving > Foundation Models in your workspace and override with --var llm_endpoint=<name>.
+    default: databricks-meta-llama-3-3-70b-instruct
+
+targets:
+  dev:
+    mode: development
+    default: true
+    # Auth comes from your CLI profile: databricks bundle deploy -t dev -p <profile>

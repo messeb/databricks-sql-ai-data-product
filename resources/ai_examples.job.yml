@@ -1,0 +1,170 @@
+resources:
+  jobs:
+    sql_llm_ml_examples:
+      name: sql-llm-ml-examples
+      max_concurrent_runs: 1
+      description: >
+        Examples on serverless compute: SQL AI functions, SQL and Python UDFs, pipe syntax, SQL scripting,
+        ai_forecast (preview, optional), an LLM chat call, similar tickets, data contract quality checks,
+        a churn model in Unity Catalog with a serving endpoint.
+
+      parameters:
+        - name: catalog
+          default: ${var.catalog}
+        - name: schema
+          default: ${var.schema}
+        - name: llm_endpoint
+          default: ${var.llm_endpoint}
+        - name: data_dir
+          default: ${workspace.file_path}/data
+        - name: contracts_dir
+          default: ${workspace.file_path}/contracts
+        - name: src_dir
+          default: ${workspace.file_path}/src
+
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "2"
+            dependencies:
+              - scikit-learn
+              - mlflow
+              - pandas
+              - pyyaml
+              - databricks-sdk
+
+      tasks:
+        - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/setup_data.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --data_dir={{job.parameters.data_dir}}
+
+        - task_key: sql_ai_functions
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/run_sql.py
+            parameters:
+              - --file=${workspace.file_path}/sql/01_ai_functions.sql
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+
+        - task_key: sql_udfs
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/run_sql.py
+            parameters:
+              - --file=${workspace.file_path}/sql/02_sql_udfs.sql
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+
+        - task_key: pipe_and_identifier
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/run_sql.py
+            parameters:
+              - --file=${workspace.file_path}/sql/03_pipe_and_identifier.sql
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+
+        - task_key: sql_scripting
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/run_sql.py
+            parameters:
+              - --file=${workspace.file_path}/sql/04_sql_scripting.sql
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+              - --single_statement
+
+        - task_key: ai_forecast_optional
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/run_sql.py
+            parameters:
+              - --file=${workspace.file_path}/sql/05_ai_forecast.sql
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+              - --optional
+
+        - task_key: llm_reply_drafts
+          depends_on:
+            - task_key: sql_ai_functions
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/llm_reply_drafts.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --llm_endpoint={{job.parameters.llm_endpoint}}
+
+        - task_key: similar_tickets
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/similar_tickets.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+
+        - task_key: contract_quality_checks
+          depends_on:
+            - task_key: sql_ai_functions
+            - task_key: sql_udfs
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/quality_checks.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+              - --contracts_dir={{job.parameters.contracts_dir}}
+
+        - task_key: train_churn_model
+          depends_on:
+            - task_key: setup_data
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/train_churn_model.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}
+
+        - task_key: serve_churn_model
+          depends_on:
+            - task_key: train_churn_model
+          environment_key: default
+          spark_python_task:
+            python_file: ../src/serve_churn_model.py
+            parameters:
+              - --catalog={{job.parameters.catalog}}
+              - --src_dir={{job.parameters.src_dir}}
+              - --schema={{job.parameters.schema}}

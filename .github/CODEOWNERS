@@ -1,0 +1,4 @@
+# Global owner: every PR needs a review from the maintainer.
+*                       @messeb
+/contracts/             @messeb
+/.github/workflows/     @messeb

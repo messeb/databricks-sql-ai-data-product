@@ -1,0 +1,301 @@
+ticket_id,customer_id,created_at,text,true_category
+T00001,C00271,2026-11-23,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00002,C00032,2026-11-27,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00003,C00085,2026-11-11,I cannot change the email address on my Data Connect account.,account
+T00004,C00349,2026-11-07,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00005,C00262,2026-11-15,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00006,C00263,2026-11-14,"We are moving to a competitor, please close our Data Connect subscription at the end of the month.",cancellation
+T00007,C00345,2026-11-26,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00008,C00131,2026-11-27,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00009,C00024,2026-11-14,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00010,C00036,2026-11-16,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00011,C00394,2026-11-05,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00012,C00196,2026-11-15,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00013,C00042,2026-11-22,"We are moving to a competitor, please close our Team Workspace subscription at the end of the month.",cancellation
+T00014,C00061,2026-11-06,"Thanks for the quick help with Insight Suite, the support team was excellent.",praise
+T00015,C00373,2026-11-08,I love how easy Data Connect is to use now. Great work on the latest release.,praise
+T00016,C00238,2026-11-22,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00017,C00118,2026-11-08,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00018,C00097,2026-11-24,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00019,C00315,2026-11-25,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00020,C00106,2026-11-03,"Thanks for the quick help with Data Connect, the support team was excellent.",praise
+T00021,C00307,2026-11-22,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00022,C00380,2026-11-02,I cannot change the email address on my Data Connect account.,account
+T00023,C00387,2026-11-28,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00024,C00120,2026-11-27,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00025,C00122,2026-11-10,I love how easy Insight Suite is to use now. Great work on the latest release.,praise
+T00026,C00154,2026-11-09,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00027,C00321,2026-11-22,Why did the price of Data Connect go up without any notice?,billing
+T00028,C00177,2026-11-21,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00029,C00210,2026-11-05,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00030,C00124,2026-11-28,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00031,C00238,2026-11-02,Why did the price of Data Connect go up without any notice?,billing
+T00032,C00199,2026-11-08,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00033,C00231,2026-11-28,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00034,C00027,2026-11-09,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00035,C00038,2026-11-07,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00036,C00107,2026-11-28,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00037,C00109,2026-11-07,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00038,C00125,2026-11-23,"Thanks for the quick help with Team Workspace, the support team was excellent.",praise
+T00039,C00123,2026-11-18,I cannot change the email address on my Team Workspace account.,account
+T00040,C00239,2026-11-18,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00041,C00185,2026-11-17,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00042,C00370,2026-11-16,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00043,C00190,2026-11-11,"We are moving to a competitor, please close our Data Connect subscription at the end of the month.",cancellation
+T00044,C00380,2026-11-05,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00045,C00152,2026-11-05,Why did the price of Team Workspace go up without any notice?,billing
+T00046,C00292,2026-11-27,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00047,C00132,2026-11-25,Why did the price of Insight Suite go up without any notice?,billing
+T00048,C00087,2026-11-24,"We are moving to a competitor, please close our Team Workspace subscription at the end of the month.",cancellation
+T00049,C00369,2026-11-18,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00050,C00269,2026-11-02,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00051,C00392,2026-11-01,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00052,C00035,2026-11-23,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00053,C00192,2026-11-02,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00054,C00009,2026-11-01,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00055,C00009,2026-11-17,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00056,C00258,2026-11-27,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00057,C00055,2026-11-04,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00058,C00318,2026-11-17,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00059,C00204,2026-11-03,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00060,C00290,2026-11-08,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00061,C00351,2026-11-27,"Thanks for the quick help with Insight Suite, the support team was excellent.",praise
+T00062,C00208,2026-11-13,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00063,C00327,2026-11-01,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00064,C00223,2026-11-21,I cannot change the email address on my Team Workspace account.,account
+T00065,C00118,2026-11-07,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00066,C00024,2026-11-03,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00067,C00092,2026-11-28,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00068,C00386,2026-11-27,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00069,C00154,2026-11-06,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00070,C00197,2026-11-25,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00071,C00028,2026-11-04,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00072,C00310,2026-11-25,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00073,C00016,2026-11-21,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00074,C00117,2026-11-12,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00075,C00096,2026-11-22,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00076,C00396,2026-11-20,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00077,C00043,2026-11-09,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00078,C00379,2026-11-13,Why did the price of Data Connect go up without any notice?,billing
+T00079,C00003,2026-11-10,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00080,C00068,2026-11-03,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00081,C00053,2026-11-01,"My invoice for Team Workspace is wrong, the amount does not match my plan.",billing
+T00082,C00306,2026-11-20,Why did the price of Pro Analytics go up without any notice?,billing
+T00083,C00150,2026-11-14,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00084,C00293,2026-11-17,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00085,C00072,2026-11-09,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00086,C00033,2026-11-06,Login to Data Connect fails with an error after the last update. Very frustrating.,technical
+T00087,C00248,2026-11-26,Login to Insight Suite fails with an error after the last update. Very frustrating.,technical
+T00088,C00370,2026-11-21,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00089,C00235,2026-11-04,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00090,C00171,2026-11-27,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00091,C00172,2026-11-14,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00092,C00165,2026-11-20,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00093,C00161,2026-11-06,"Thanks for the quick help with Team Workspace, the support team was excellent.",praise
+T00094,C00377,2026-11-23,I love how easy Insight Suite is to use now. Great work on the latest release.,praise
+T00095,C00193,2026-11-09,I cannot change the email address on my Insight Suite account.,account
+T00096,C00059,2026-11-19,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00097,C00350,2026-11-25,Why did the price of Data Connect go up without any notice?,billing
+T00098,C00225,2026-11-26,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00099,C00210,2026-11-22,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00100,C00124,2026-11-09,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00101,C00038,2026-11-15,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00102,C00274,2026-11-17,I love how easy Team Workspace is to use now. Great work on the latest release.,praise
+T00103,C00185,2026-11-23,I love how easy Pro Analytics is to use now. Great work on the latest release.,praise
+T00104,C00394,2026-11-08,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00105,C00332,2026-11-20,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00106,C00386,2026-11-11,Why did the price of Team Workspace go up without any notice?,billing
+T00107,C00006,2026-11-04,I love how easy Pro Analytics is to use now. Great work on the latest release.,praise
+T00108,C00229,2026-11-12,Why did the price of Data Connect go up without any notice?,billing
+T00109,C00177,2026-11-01,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00110,C00044,2026-11-04,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00111,C00160,2026-11-11,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00112,C00179,2026-11-16,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00113,C00164,2026-11-03,Why did the price of Team Workspace go up without any notice?,billing
+T00114,C00012,2026-11-28,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00115,C00380,2026-11-08,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00116,C00170,2026-11-18,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00117,C00208,2026-11-21,Login to Data Connect fails with an error after the last update. Very frustrating.,technical
+T00118,C00203,2026-11-01,Why did the price of Team Workspace go up without any notice?,billing
+T00119,C00304,2026-11-14,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00120,C00106,2026-11-09,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00121,C00275,2026-11-06,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00122,C00059,2026-11-09,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00123,C00306,2026-11-13,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00124,C00181,2026-11-28,I cannot change the email address on my Insight Suite account.,account
+T00125,C00315,2026-11-19,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00126,C00061,2026-11-08,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00127,C00356,2026-11-05,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00128,C00295,2026-11-13,Login to Data Connect fails with an error after the last update. Very frustrating.,technical
+T00129,C00285,2026-11-06,Login to Data Connect fails with an error after the last update. Very frustrating.,technical
+T00130,C00162,2026-11-27,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00131,C00005,2026-11-16,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00132,C00210,2026-11-22,"My invoice for Team Workspace is wrong, the amount does not match my plan.",billing
+T00133,C00251,2026-11-06,"The dashboard in Team Workspace loads very slowly, almost a minute for each page.",technical
+T00134,C00150,2026-11-02,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00135,C00087,2026-11-25,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00136,C00282,2026-11-17,"The dashboard in Team Workspace loads very slowly, almost a minute for each page.",technical
+T00137,C00397,2026-11-18,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00138,C00390,2026-11-24,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00139,C00053,2026-11-24,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00140,C00017,2026-11-15,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00141,C00061,2026-11-25,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00142,C00364,2026-11-20,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00143,C00106,2026-11-27,I cannot change the email address on my Data Connect account.,account
+T00144,C00273,2026-11-09,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00145,C00361,2026-11-10,I cannot change the email address on my Insight Suite account.,account
+T00146,C00070,2026-11-25,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00147,C00336,2026-11-05,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00148,C00075,2026-11-23,I cannot change the email address on my Data Connect account.,account
+T00149,C00251,2026-11-05,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00150,C00193,2026-11-15,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00151,C00264,2026-11-24,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00152,C00250,2026-11-11,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00153,C00326,2026-11-22,I cannot change the email address on my Team Workspace account.,account
+T00154,C00112,2026-11-14,I cannot change the email address on my Team Workspace account.,account
+T00155,C00166,2026-11-27,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00156,C00290,2026-11-28,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00157,C00024,2026-11-04,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00158,C00064,2026-11-28,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00159,C00220,2026-11-07,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00160,C00082,2026-11-28,"Thanks for the quick help with Insight Suite, the support team was excellent.",praise
+T00161,C00336,2026-11-12,I love how easy Pro Analytics is to use now. Great work on the latest release.,praise
+T00162,C00027,2026-11-13,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00163,C00336,2026-11-03,I cannot change the email address on my Team Workspace account.,account
+T00164,C00245,2026-11-03,I cannot change the email address on my Data Connect account.,account
+T00165,C00005,2026-11-01,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00166,C00356,2026-11-05,I cannot change the email address on my Team Workspace account.,account
+T00167,C00046,2026-11-24,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00168,C00189,2026-11-10,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00169,C00036,2026-11-17,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00170,C00180,2026-11-24,I cannot change the email address on my Team Workspace account.,account
+T00171,C00211,2026-11-20,Why did the price of Data Connect go up without any notice?,billing
+T00172,C00052,2026-11-05,I cannot change the email address on my Pro Analytics account.,account
+T00173,C00220,2026-11-11,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00174,C00331,2026-11-03,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00175,C00399,2026-11-23,Why did the price of Insight Suite go up without any notice?,billing
+T00176,C00106,2026-11-17,Why did the price of Insight Suite go up without any notice?,billing
+T00177,C00152,2026-11-21,I cannot change the email address on my Team Workspace account.,account
+T00178,C00198,2026-11-04,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00179,C00271,2026-11-01,Why did the price of Pro Analytics go up without any notice?,billing
+T00180,C00199,2026-11-28,I love how easy Data Connect is to use now. Great work on the latest release.,praise
+T00181,C00280,2026-11-22,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00182,C00009,2026-11-19,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00183,C00021,2026-11-02,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00184,C00322,2026-11-23,I love how easy Insight Suite is to use now. Great work on the latest release.,praise
+T00185,C00360,2026-11-13,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00186,C00143,2026-11-03,Why did the price of Data Connect go up without any notice?,billing
+T00187,C00080,2026-11-18,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00188,C00159,2026-11-23,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00189,C00126,2026-11-03,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00190,C00314,2026-11-20,"Thanks for the quick help with Team Workspace, the support team was excellent.",praise
+T00191,C00062,2026-11-01,Why did the price of Data Connect go up without any notice?,billing
+T00192,C00255,2026-11-12,I cannot change the email address on my Data Connect account.,account
+T00193,C00086,2026-11-12,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00194,C00395,2026-11-01,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00195,C00269,2026-11-03,Login to Insight Suite fails with an error after the last update. Very frustrating.,technical
+T00196,C00255,2026-11-15,Why did the price of Pro Analytics go up without any notice?,billing
+T00197,C00291,2026-11-06,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00198,C00294,2026-11-22,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00199,C00023,2026-11-28,I cannot change the email address on my Pro Analytics account.,account
+T00200,C00242,2026-11-12,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00201,C00019,2026-11-18,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00202,C00165,2026-11-08,"We are moving to a competitor, please close our Data Connect subscription at the end of the month.",cancellation
+T00203,C00139,2026-11-27,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00204,C00258,2026-11-22,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00205,C00265,2026-11-02,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00206,C00145,2026-11-25,"Thanks for the quick help with Team Workspace, the support team was excellent.",praise
+T00207,C00284,2026-11-15,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00208,C00289,2026-11-26,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00209,C00238,2026-11-12,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00210,C00376,2026-11-18,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00211,C00004,2026-11-14,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00212,C00326,2026-11-27,Why did the price of Insight Suite go up without any notice?,billing
+T00213,C00001,2026-11-25,I cannot change the email address on my Insight Suite account.,account
+T00214,C00106,2026-11-17,"Please add my colleague to our Pro Analytics workspace, thanks.",account
+T00215,C00031,2026-11-05,I love how easy Team Workspace is to use now. Great work on the latest release.,praise
+T00216,C00119,2026-11-28,I cannot change the email address on my Pro Analytics account.,account
+T00217,C00235,2026-11-24,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00218,C00327,2026-11-27,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00219,C00223,2026-11-22,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00220,C00134,2026-11-28,"Thanks for the quick help with Insight Suite, the support team was excellent.",praise
+T00221,C00163,2026-11-15,Login to Insight Suite fails with an error after the last update. Very frustrating.,technical
+T00222,C00070,2026-11-25,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00223,C00055,2026-11-06,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00224,C00062,2026-11-18,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00225,C00158,2026-11-15,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00226,C00081,2026-11-26,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00227,C00168,2026-11-05,I cannot change the email address on my Data Connect account.,account
+T00228,C00203,2026-11-17,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00229,C00090,2026-11-01,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00230,C00049,2026-11-15,I love how easy Data Connect is to use now. Great work on the latest release.,praise
+T00231,C00007,2026-11-02,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00232,C00102,2026-11-27,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00233,C00299,2026-11-19,"The dashboard in Pro Analytics loads very slowly, almost a minute for each page.",technical
+T00234,C00034,2026-11-07,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00235,C00048,2026-11-28,"We are moving to a competitor, please close our Data Connect subscription at the end of the month.",cancellation
+T00236,C00022,2026-11-15,"We are moving to a competitor, please close our Pro Analytics subscription at the end of the month.",cancellation
+T00237,C00371,2026-11-13,Why did the price of Team Workspace go up without any notice?,billing
+T00238,C00089,2026-11-12,Login to Team Workspace fails with an error after the last update. Very frustrating.,technical
+T00239,C00144,2026-11-15,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00240,C00332,2026-11-10,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00241,C00032,2026-11-03,"The dashboard in Team Workspace loads very slowly, almost a minute for each page.",technical
+T00242,C00103,2026-11-21,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00243,C00196,2026-11-26,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00244,C00177,2026-11-19,"Please add my colleague to our Team Workspace workspace, thanks.",account
+T00245,C00093,2026-11-01,Login to Insight Suite fails with an error after the last update. Very frustrating.,technical
+T00246,C00399,2026-11-09,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00247,C00393,2026-11-19,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00248,C00127,2026-11-22,"Thanks for the quick help with Pro Analytics, the support team was excellent.",praise
+T00249,C00392,2026-11-08,Why did the price of Pro Analytics go up without any notice?,billing
+T00250,C00089,2026-11-06,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00251,C00303,2026-11-01,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00252,C00289,2026-11-07,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00253,C00090,2026-11-16,"We are moving to a competitor, please close our Insight Suite subscription at the end of the month.",cancellation
+T00254,C00309,2026-11-08,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00255,C00170,2026-11-20,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00256,C00368,2026-11-06,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00257,C00012,2026-11-05,I love how easy Pro Analytics is to use now. Great work on the latest release.,praise
+T00258,C00270,2026-11-28,I cannot change the email address on my Pro Analytics account.,account
+T00259,C00361,2026-11-22,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00260,C00155,2026-11-11,Insight Suite keeps crashing when I try to export a report. This is blocking my team.,technical
+T00261,C00328,2026-11-16,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00262,C00115,2026-11-22,I cannot change the email address on my Insight Suite account.,account
+T00263,C00158,2026-11-24,I cannot change the email address on my Team Workspace account.,account
+T00264,C00374,2026-11-01,I cannot change the email address on my Data Connect account.,account
+T00265,C00094,2026-11-20,I love how easy Pro Analytics is to use now. Great work on the latest release.,praise
+T00266,C00328,2026-11-19,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00267,C00170,2026-11-24,"My invoice for Data Connect is wrong, the amount does not match my plan.",billing
+T00268,C00086,2026-11-21,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00269,C00229,2026-11-01,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00270,C00180,2026-11-09,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00271,C00198,2026-11-15,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00272,C00253,2026-11-13,I want to cancel Team Workspace and delete all my data. Honestly the service has been disappointing.,cancellation
+T00273,C00246,2026-11-26,Login to Pro Analytics fails with an error after the last update. Very frustrating.,technical
+T00274,C00232,2026-11-03,I want to cancel Data Connect and delete all my data. Honestly the service has been disappointing.,cancellation
+T00275,C00011,2026-11-11,I want to cancel Insight Suite and delete all my data. Honestly the service has been disappointing.,cancellation
+T00276,C00176,2026-11-06,"I was charged twice for Pro Analytics this month, please refund the extra payment.",billing
+T00277,C00281,2026-11-03,I want to cancel Pro Analytics and delete all my data. Honestly the service has been disappointing.,cancellation
+T00278,C00361,2026-11-01,"The dashboard in Team Workspace loads very slowly, almost a minute for each page.",technical
+T00279,C00311,2026-11-14,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00280,C00106,2026-11-07,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00281,C00339,2026-11-10,"The dashboard in Insight Suite loads very slowly, almost a minute for each page.",technical
+T00282,C00202,2026-11-19,Pro Analytics keeps crashing when I try to export a report. This is blocking my team.,technical
+T00283,C00028,2026-11-12,"Please add my colleague to our Data Connect workspace, thanks.",account
+T00284,C00339,2026-11-21,"I was charged twice for Insight Suite this month, please refund the extra payment.",billing
+T00285,C00014,2026-11-07,I cannot change the email address on my Pro Analytics account.,account
+T00286,C00243,2026-11-28,"My invoice for Pro Analytics is wrong, the amount does not match my plan.",billing
+T00287,C00251,2026-11-22,"My invoice for Team Workspace is wrong, the amount does not match my plan.",billing
+T00288,C00095,2026-11-12,Why did the price of Team Workspace go up without any notice?,billing
+T00289,C00229,2026-11-02,"We are moving to a competitor, please close our Data Connect subscription at the end of the month.",cancellation
+T00290,C00116,2026-11-27,"My invoice for Insight Suite is wrong, the amount does not match my plan.",billing
+T00291,C00386,2026-11-23,"I was charged twice for Data Connect this month, please refund the extra payment.",billing
+T00292,C00278,2026-11-14,I cannot change the email address on my Insight Suite account.,account
+T00293,C00199,2026-11-27,"Thanks for the quick help with Pro Analytics, the support team was excellent.",praise
+T00294,C00294,2026-11-08,"The dashboard in Team Workspace loads very slowly, almost a minute for each page.",technical
+T00295,C00366,2026-11-02,Team Workspace keeps crashing when I try to export a report. This is blocking my team.,technical
+T00296,C00062,2026-11-25,"The dashboard in Data Connect loads very slowly, almost a minute for each page.",technical
+T00297,C00099,2026-11-05,Data Connect keeps crashing when I try to export a report. This is blocking my team.,technical
+T00298,C00104,2026-11-27,"I was charged twice for Team Workspace this month, please refund the extra payment.",billing
+T00299,C00373,2026-11-26,"Please add my colleague to our Insight Suite workspace, thanks.",account
+T00300,C00283,2026-11-11,"My invoice for Team Workspace is wrong, the amount does not match my plan.",billing

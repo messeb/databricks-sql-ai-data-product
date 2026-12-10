@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Local DuckDB outputs and models
+local/.venv/
+local/ai_examples.duckdb
+local/ai_examples.duckdb.wal
+local/models/
+
+# Databricks CLI state
+.databricks/
+
+# Environment and secrets
+.env
+.env.local
+*.local
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+logs/
+tmp/

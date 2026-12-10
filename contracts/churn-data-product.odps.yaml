@@ -1,0 +1,24 @@
+# Data product descriptor (Bitol ODPS style). Wraps the two output contracts above.
+# Target ODPS v1.1.0 per the book; verify field names against the version you adopt.
+apiVersion: v1.0.0
+kind: DataProduct
+id: dp-customer-churn
+name: Customer churn and support insights
+version: 1.0.0
+status: draft             # human-approved promotion to active
+type: consumerAligned     # sourceAligned | consumerAligned | aggregate
+description:
+  purpose: Customer and support data for churn analysis, reply drafting and churn scoring.
+team:
+  name: data-platform-examples
+  owner: messeb
+inputPorts: []            # synthetic CSVs stand in for upstream sources here
+outputPorts:
+  - name: customers
+    version: 1.0.0
+    contractId: odcs-customers
+    description: Customer attributes and churn label.
+  - name: support_tickets_ai
+    version: 1.0.0
+    contractId: odcs-support-tickets
+    description: Support tickets with AI sentiment and category.

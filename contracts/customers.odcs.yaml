@@ -1,0 +1,52 @@
+# Data contract (Bitol ODCS style) for the customers output.
+# Source of truth for the shape of data/customers.csv and the Delta table `customers`.
+# The book targets ODCS v3.2.0; check apiVersion and field names against the version you adopt.
+apiVersion: v3.0.2
+kind: DataContract
+id: odcs-customers
+name: Customers
+version: 1.0.0            # SemVer: see CONTRIBUTING.md for what each bump means
+status: draft             # proposed | draft | active | deprecated | retired (human-approved)
+domain: customer-analytics
+dataProduct: dp-customer-churn
+owner: messeb
+description:
+  purpose: Customer attributes used to train and score churn models.
+  limitations: Synthetic sample data. Not for production decisions.
+schema:
+  - name: customers
+    physicalName: workspace.ai_examples.customers
+    properties:
+      - name: customer_id
+        logicalType: string
+        required: true
+        primaryKey: true
+        description: Stable customer identifier, format C00001.
+      - name: tenure_months
+        logicalType: integer
+        required: true
+        quality:
+          - type: sql
+            description: Tenure is between 0 and 120 months.
+            query: SELECT COUNT(*) FROM customers WHERE tenure_months < 0 OR tenure_months > 120
+            mustBeLessOrEqualTo: 0
+      - name: contract_type
+        logicalType: string
+        required: true
+        description: One of month-to-month, one-year, two-year.
+      - name: monthly_charges
+        logicalType: number
+        required: true
+        description: Monthly charge in EUR.
+      - name: support_calls
+        logicalType: integer
+        required: true
+      - name: churned
+        logicalType: integer
+        required: true
+        description: Label. 1 if the customer churned, 0 otherwise.
+        quality:
+          - type: sql
+            description: Label is 0 or 1 only.
+            query: SELECT COUNT(*) FROM customers WHERE churned NOT IN (0, 1)
+            mustBeLessOrEqualTo: 0

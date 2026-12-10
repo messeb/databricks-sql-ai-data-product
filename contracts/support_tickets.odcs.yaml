@@ -1,0 +1,37 @@
+# Data contract (Bitol ODCS style) for support tickets and their AI-derived columns.
+apiVersion: v3.0.2
+kind: DataContract
+id: odcs-support-tickets
+name: Support tickets
+version: 1.0.0
+status: draft
+domain: customer-support
+dataProduct: dp-customer-churn
+owner: messeb
+description:
+  purpose: Free-text support tickets, enriched with sentiment and category by SQL AI functions.
+  limitations: Sentiment and category are model outputs and can be wrong. Review before using them for decisions.
+schema:
+  - name: support_tickets_ai
+    physicalName: workspace.ai_examples.support_tickets_ai
+    properties:
+      - name: ticket_id
+        logicalType: string
+        required: true
+        primaryKey: true
+      - name: customer_id
+        logicalType: string
+        required: true
+        description: Foreign key to customers.customer_id.
+      - name: text
+        logicalType: string
+        required: true
+        classification: personal   # free text can contain personal data
+      - name: sentiment
+        logicalType: string
+        required: true
+        description: One of positive, negative, neutral, mixed (ai_analyze_sentiment).
+      - name: category
+        logicalType: string
+        required: true
+        description: One of billing, technical, account, cancellation, praise, other (ai_classify).

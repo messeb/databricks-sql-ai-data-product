@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+
+      - name: Data generator is reproducible
+        run: |
+          python3 data/make_data.py
+          git diff --exit-code -- data/
+
+      - name: Contract tests
+        run: uv run --with pyyaml --with pytest --with pandas --with scikit-learn --with duckdb pytest tests -q
+
+      - name: Local DuckDB pipeline
+        working-directory: local
+        run: uv run python run_all.py
